@@ -114,11 +114,14 @@
   // Inside any paragraph, <span class="spoiler">text</span> is blacked out until tapped.
   main.querySelectorAll('h2').forEach(function(h){
     if (!/^Story events/.test(h.textContent)) return;
-    var hidden = h.nextElementSibling; if (!hidden) return;
-    var box = el('div', 'spoil-box'), btn = el('button', 'spoil-btn', 'Show story events');
+    var parts = [], n = h.nextElementSibling;
+    while (n && n.tagName !== 'H2' && !n.classList.contains('catlinks')){ parts.push(n); n = n.nextElementSibling; }
+    if (!parts.length) return;
+    var box = el('div', 'spoil-box'), btn = el('button', 'spoil-btn', 'Show story events'), hidden = el('div', 'spoil-in');
     btn.type = 'button'; btn.setAttribute('aria-expanded', 'false');
     box.appendChild(el('p', '', 'This section reveals what happens in the episodes.'));
-    hidden.parentNode.insertBefore(box, hidden); box.appendChild(btn); box.appendChild(hidden); hidden.hidden = true;
+    h.parentNode.insertBefore(box, parts[0]); box.appendChild(btn); box.appendChild(hidden);
+    parts.forEach(function(x){ hidden.appendChild(x); }); hidden.hidden = true;
     btn.addEventListener('click', function(){
       var open = hidden.hidden; hidden.hidden = !open;
       btn.textContent = open ? 'Hide story events' : 'Show story events'; btn.setAttribute('aria-expanded', String(open));
