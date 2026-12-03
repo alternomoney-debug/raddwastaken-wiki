@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Raddwiki</title>
+<meta name="description" content="Raddwiki, the wiki for The Long Shot Initiative, House on the Bluff, and everything else on raddwastaken.art.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main data-no-toc>
+  <h1>Welcome to Raddwiki</h1>
+  <p class="from">The wiki for The Long Shot Initiative, House on the Bluff, and everything else on raddwastaken.art.</p>
+
+  <div class="mp-grid">
+    <section class="mp-box">
+      <h2>Featured article</h2>
+      <div class="in">
+        <p><b><a href="The_Long_Shot_Initiative">The Long Shot Initiative</a></b> is a science fiction book by Rad and Reza. A scientist named <a href="Ethyn_Vasek">Ethyn Vasek</a> wakes up on the spaceship <a href="Vanguard_MK1">Vanguard MK1</a> with no memory, 6.4 light years from home, while a microorganism called the <a href="Phengoclept">Phengoclept</a> eats the light of the sun he left behind.</p>
+        <p><a href="The_Long_Shot_Initiative">Read the article</a> or <a href="https://raddwastaken.art/stories/tlsi/">read the book</a>.</p>
+      </div>
+    </section>
+    <section class="mp-box">
+      <h2>Did you know</h2>
+      <div class="in">
+        <ul>
+          <li>A single <a href="Phengoclept">Phengoclept</a> cell, too small to see, holds enough energy to bring a cup of water most of the way to boiling.</li>
+          <li><a href="Jinzhou_Kenzo">Jinzhou</a>'s word for sock means "foot shirt".</li>
+          <li>The gas giant in the Asimov system is named after <a href="Bejors">a scientist who never saw it</a>.</li>
+          <li><a href="House_on_the_Bluff">House on the Bluff</a> is named after a house on a bluff on Cape Croker.</li>
+        </ul>
+      </div>
+    </section>
+  </div>
+
+  <h2 id="all">All articles</h2>
+  <div id="cats"></div>
+</main>
+<script src="articles.js"></script>
+<script>
+(function(){
+  var CATS = [['tlsi', 'The Long Shot Initiative'], ['people', 'Characters'], ['ships', 'Ships'], ['science', 'Science'], ['places', 'Places and companies'], ['rad', 'Rad’s projects']];
+  var host = document.getElementById('cats');
+  CATS.forEach(function(c){
+    var items = ARTICLES.filter(function(a){ return a.cat === c[0]; }); if (!items.length) return;
+    var h = document.createElement('h3'); h.textContent = c[1]; host.appendChild(h);
+    var ul = document.createElement('ul'); ul.className = 'plain';
+    items.forEach(function(a){ var li = document.createElement('li'), l = document.createElement('a'); l.href = a.u; l.textContent = a.t; li.appendChild(l); if (a.d) li.appendChild(document.createTextNode(': ' + a.d)); ul.appendChild(li); });
+    host.appendChild(ul);
+  });
+})();
+</script>
+<script src="wiki.js"></script>
+</body>
+</html>
