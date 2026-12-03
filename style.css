@@ -98,6 +98,7 @@ table.wikitable{ border-collapse: collapse; margin: 6px 0 20px; font-size: 15px;
 .wk-tabs div{ display: flex; gap: 2px; }
 .wk-tabs a{ padding: 6px 10px; color: var(--link); }
 .wk-tabs a.on{ color: var(--text); border-bottom: 2px solid var(--text); margin-bottom: -1px; }
+sup.dubious{ font-size: 11px; line-height: 0; margin-left: 1px; color: var(--muted); cursor: help; }
 sup.ref{ font-size: 11px; line-height: 0; margin-left: 1px; }
 ol.refs{ margin: 0 0 18px; padding-left: 26px; font-size: 14px; color: var(--muted); }
 ol.refs li{ margin: 0 0 5px; }
