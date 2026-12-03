@@ -105,6 +105,17 @@ ol.refs li{ margin: 0 0 5px; }
 ol.refs li:target{ background: var(--head); }
 .catlinks{ clear: both; margin: 28px 0 0; padding: 8px 12px; border: 1px solid var(--line); background: var(--box); font-size: 14px; }
 
+/* spoilers */
+.spoil-box{ margin: 0 0 18px; padding: 12px 14px; border: 1px solid var(--line); border-left: 4px solid #d0a13b; background: var(--box); }
+.spoil-box > p{ margin: 0 0 10px; font-size: 14px; color: var(--muted); }
+.spoil-box ul{ margin: 14px 0 0; }
+.spoil-btn{ font: inherit; font-size: 14px; color: var(--text); background: var(--head); border: 1px solid var(--line); border-radius: 2px; padding: 6px 14px; cursor: pointer; }
+.spoil-btn:hover{ border-color: var(--muted); }
+.spoiler{ background: var(--text); color: transparent; border-radius: 2px; cursor: pointer; }
+.spoiler a, .spoiler sup a{ color: transparent; pointer-events: none; }
+.spoiler.shown{ background: none; color: inherit; cursor: auto; }
+.spoiler.shown a{ color: var(--link); pointer-events: auto; }
+
 /* footer */
 .wk-foot{ padding: 18px clamp(16px, 3vw, 48px) 40px; border-top: 1px solid var(--line-soft); color: var(--muted); font-size: 13px; }
 .wk-foot a{ color: var(--muted); text-decoration: underline; }

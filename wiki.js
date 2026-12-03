@@ -110,6 +110,27 @@
     main.appendChild(rh); main.appendChild(ol);
   }
 
+  // spoilers. A "Story events" section stays hidden until the reader taps the button.
+  // Inside any paragraph, <span class="spoiler">text</span> is blacked out until tapped.
+  main.querySelectorAll('h2').forEach(function(h){
+    if (!/^Story events/.test(h.textContent)) return;
+    var hidden = h.nextElementSibling; if (!hidden) return;
+    var box = el('div', 'spoil-box'), btn = el('button', 'spoil-btn', 'Show story events');
+    btn.type = 'button'; btn.setAttribute('aria-expanded', 'false');
+    box.appendChild(el('p', '', 'This section reveals what happens in the episodes.'));
+    hidden.parentNode.insertBefore(box, hidden); box.appendChild(btn); box.appendChild(hidden); hidden.hidden = true;
+    btn.addEventListener('click', function(){
+      var open = hidden.hidden; hidden.hidden = !open;
+      btn.textContent = open ? 'Hide story events' : 'Show story events'; btn.setAttribute('aria-expanded', String(open));
+    });
+  });
+  main.querySelectorAll('.spoiler').forEach(function(sp){
+    sp.tabIndex = 0; sp.setAttribute('role', 'button'); sp.title = 'Spoiler: tap to show';
+    function show(e){ if (sp.classList.contains('shown')) return; e.preventDefault(); sp.classList.add('shown'); sp.removeAttribute('role'); sp.removeAttribute('title'); sp.removeAttribute('tabindex'); }
+    sp.addEventListener('click', show);
+    sp.addEventListener('keydown', function(e){ if (e.key === 'Enter' || e.key === ' ') show(e); });
+  });
+
   // categories bar at the bottom
   var CATNAMES = { tlsi: 'The Long Shot Initiative', people: 'The Long Shot Initiative characters', ships: 'Ships in The Long Shot Initiative', science: 'Science in The Long Shot Initiative', places: 'Places in The Long Shot Initiative', wirwi: 'Was It Really Worth It?', wpeople: 'Was It Really Worth It? characters', world: 'Wask-ki', rad: 'Rad\u2019s projects' };
   if (me){
