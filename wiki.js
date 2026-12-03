@@ -15,12 +15,31 @@
   // top bar: logo and search
   var top = el('header', 'wk-top');
   var logo = el('a', 'wk-logo', 'Raddwiki'); logo.href = './';
-  logo.appendChild(el('small', '', 'The House on the Bluff and Long Shot wiki'));
+  logo.appendChild(el('small', '', 'The Long Shot Initiative and Was It Really Worth It? wiki'));
   top.appendChild(logo);
   var search = el('div', 'wk-search'), box = el('input'), hits = el('ul');
   box.type = 'search'; box.placeholder = 'Search Raddwiki'; box.setAttribute('aria-label', 'Search Raddwiki'); box.autocomplete = 'off';
   hits.hidden = true; search.appendChild(box); search.appendChild(hits); top.appendChild(search);
   document.body.insertBefore(top, document.body.firstChild);
+
+  // menu bar under the logo, one dropdown per group, like a fandom wiki
+  var groups = window.GROUPS || [];
+  if (groups.length){
+    var menu = el('nav', 'wk-nav'); menu.setAttribute('aria-label', 'Sections');
+    groups.forEach(function(g){
+      var d = el('details'), s = el('summary', '', g.name), dd = el('div', 'dd');
+      var over = el('a', 'over', g.name + ' overview'); over.href = './#g-' + g.key; dd.appendChild(over);
+      g.cats.forEach(function(c){
+        var items = list.filter(function(a){ return a.cat === c[0]; }); if (!items.length) return;
+        if (g.cats.length > 1) dd.appendChild(el('b', '', c[1]));
+        items.forEach(function(a){ var l = el('a', '', a.t); l.href = a.u; dd.appendChild(l); });
+      });
+      d.appendChild(s); d.appendChild(dd); menu.appendChild(d);
+      d.addEventListener('toggle', function(){ if (d.open) menu.querySelectorAll('details[open]').forEach(function(o){ if (o !== d) o.open = false; }); });
+    });
+    document.body.insertBefore(menu, top.nextSibling);
+    document.addEventListener('click', function(e){ if (!menu.contains(e.target)) menu.querySelectorAll('details[open]').forEach(function(o){ o.open = false; }); });
+  }
 
   var picked = 0, found = [];
   function find(q){
@@ -92,7 +111,7 @@
   }
 
   // categories bar at the bottom
-  var CATNAMES = { tlsi: 'The Long Shot Initiative', people: 'The Long Shot Initiative characters', ships: 'Ships in The Long Shot Initiative', science: 'Science in The Long Shot Initiative', places: 'Places in The Long Shot Initiative', rad: 'Rad\u2019s projects' };
+  var CATNAMES = { tlsi: 'The Long Shot Initiative', people: 'The Long Shot Initiative characters', ships: 'Ships in The Long Shot Initiative', science: 'Science in The Long Shot Initiative', places: 'Places in The Long Shot Initiative', wirwi: 'Was It Really Worth It?', wpeople: 'Was It Really Worth It? characters', world: 'Wask-ki', rad: 'Rad\u2019s projects' };
   if (me){
     var cats = [me.cat].concat(me.cats || []), bar = el('div', 'catlinks');
     bar.appendChild(el('b', '', 'Categories: '));

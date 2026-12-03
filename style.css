@@ -34,6 +34,18 @@ a.new{ color: var(--link-new); }
 .wk-search li a small{ display: block; color: var(--muted); font-size: 13px; }
 .wk-search li a:hover, .wk-search li a.on{ background: var(--head); text-decoration: none; }
 
+/* menu bar */
+.wk-nav{ display: flex; flex-wrap: wrap; gap: 0 26px; padding: 0 clamp(16px, 3vw, 48px); border-bottom: 1px solid var(--line-soft); background: var(--box); font-size: 15px; }
+.wk-nav details{ position: relative; }
+.wk-nav summary{ list-style: none; cursor: pointer; padding: 10px 0; color: var(--text); }
+.wk-nav summary::-webkit-details-marker{ display: none; }
+.wk-nav summary::after{ content: ' \25BE'; color: var(--muted); }
+.wk-nav details[open] summary{ color: var(--link); }
+.wk-nav .dd{ position: absolute; z-index: 6; top: 100%; left: -14px; min-width: 280px; max-height: 70vh; overflow: auto; padding: 8px 14px 12px; background: var(--box); border: 1px solid var(--line); }
+.wk-nav .dd b{ display: block; margin: 10px 0 2px; padding-top: 8px; border-top: 1px solid var(--line-soft); font-size: 14px; color: var(--muted); }
+.wk-nav .dd a{ display: block; padding: 4px 0; }
+.wk-nav .dd a.over{ font-weight: 700; }
+
 /* layout */
 .page{ display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 40px; padding: 28px clamp(16px, 3vw, 48px) 64px; max-width: 1400px; }
 .page.no-toc{ grid-template-columns: minmax(0, 1fr); }
@@ -104,4 +116,7 @@ ol.refs li:target{ background: var(--head); }
   .mp-grid{ grid-template-columns: 1fr; }
   .wk-top{ flex-wrap: wrap; }
   .wk-search{ max-width: none; flex-basis: 100%; }
+  .wk-nav{ gap: 0 18px; }
+  .wk-nav details[open]{ flex-basis: 100%; }
+  .wk-nav .dd{ position: static; min-width: 0; max-height: none; margin: 0 0 10px; }
 }

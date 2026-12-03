@@ -4,13 +4,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Raddwiki</title>
-<meta name="description" content="Raddwiki, the wiki for The Long Shot Initiative, House on the Bluff, and everything else on raddwastaken.art.">
+<meta name="description" content="Raddwiki, the wiki for The Long Shot Initiative, Was It Really Worth It?, and everything else on raddwastaken.art.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <main data-no-toc>
   <h1>Welcome to Raddwiki</h1>
-  <p class="from">The wiki for The Long Shot Initiative, House on the Bluff, and everything else on raddwastaken.art.</p>
+  <p class="from">The wiki for <a href="#g-tlsi">The Long Shot Initiative</a>, <a href="#g-wirwi">Was It Really Worth It?</a>, the world of <a href="#g-world">Wask-ki</a> they share, and <a href="#g-rad">Rad’s other projects</a>.</p>
 
   <div class="mp-grid">
     <section class="mp-box">
@@ -27,26 +27,36 @@
           <li>A single <a href="Phengoclept">Phengoclept</a> cell, too small to see, holds enough energy to bring a cup of water most of the way to boiling.</li>
           <li><a href="Jinzhou_Kenzo">Jinzhou</a>'s word for sock means "foot shirt".</li>
           <li>The gas giant in the Asimov system is named after <a href="Bejors">a scientist who never saw it</a>.</li>
+          <li>Most people on Wask-ki blame the cold on <a href="The_Wanderer">a blue star</a>, not on what is actually eating the sun.</li>
+          <li>The narrator of <a href="Was_It_Really_Worth_It">Was It Really Worth It?</a> can fit <a href="Antle_Emili_Bernard">everything he owns</a> in a book bag, a suitcase and one box.</li>
           <li><a href="House_on_the_Bluff">House on the Bluff</a> is named after a house on a bluff on Cape Croker.</li>
         </ul>
       </div>
     </section>
   </div>
 
-  <h2 id="all">All articles</h2>
-  <div id="cats"></div>
+  <div id="all"></div>
 </main>
 <script src="articles.js"></script>
 <script>
 (function(){
-  var CATS = [['tlsi', 'The Long Shot Initiative'], ['people', 'Characters'], ['ships', 'Ships'], ['science', 'Science'], ['places', 'Places and companies'], ['rad', 'Rad’s projects']];
-  var host = document.getElementById('cats');
-  CATS.forEach(function(c){
-    var items = ARTICLES.filter(function(a){ return a.cat === c[0]; }); if (!items.length) return;
-    var h = document.createElement('h3'); h.textContent = c[1]; h.id = 'cat-' + c[0]; host.appendChild(h);
-    var ul = document.createElement('ul'); ul.className = 'plain';
-    items.forEach(function(a){ var li = document.createElement('li'), l = document.createElement('a'); l.href = a.u; l.textContent = a.t; li.appendChild(l); if (a.d) li.appendChild(document.createTextNode(': ' + a.d)); ul.appendChild(li); });
-    host.appendChild(ul);
+  var INTRO = {
+    tlsi: 'A science fiction book by Rad and Reza. A scientist wakes up on a spaceship with no memory, far from a home whose sun is being eaten. <a href="https://raddwastaken.art/stories/tlsi/">Read the book</a>.',
+    wirwi: 'An animated series by Rad, set in Port Jiji a few years before the book. A porter named Antle tells the story of the day the dam broke.',
+    world: 'The planet both stories take place on, and the company that runs most of it.',
+    rad: 'Everything else Rad makes.'
+  };
+  var host = document.getElementById('all');
+  GROUPS.forEach(function(g){
+    var h = document.createElement('h2'); h.textContent = g.name; h.id = 'g-' + g.key; host.appendChild(h);
+    var p = document.createElement('p'); p.innerHTML = INTRO[g.key] || ''; host.appendChild(p);
+    g.cats.forEach(function(c){
+      var items = ARTICLES.filter(function(a){ return a.cat === c[0]; }); if (!items.length) return;
+      var h3 = document.createElement('h3'); h3.textContent = c[1]; h3.id = 'cat-' + c[0]; host.appendChild(h3);
+      var ul = document.createElement('ul'); ul.className = 'plain';
+      items.forEach(function(a){ var li = document.createElement('li'), l = document.createElement('a'); l.href = a.u; l.textContent = a.t; li.appendChild(l); if (a.d) li.appendChild(document.createTextNode(': ' + a.d)); ul.appendChild(li); });
+      host.appendChild(ul);
+    });
   });
 })();
 </script>
