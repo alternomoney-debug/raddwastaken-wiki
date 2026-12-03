@@ -43,7 +43,7 @@
   var host = document.getElementById('cats');
   CATS.forEach(function(c){
     var items = ARTICLES.filter(function(a){ return a.cat === c[0]; }); if (!items.length) return;
-    var h = document.createElement('h3'); h.textContent = c[1]; host.appendChild(h);
+    var h = document.createElement('h3'); h.textContent = c[1]; h.id = 'cat-' + c[0]; host.appendChild(h);
     var ul = document.createElement('ul'); ul.className = 'plain';
     items.forEach(function(a){ var li = document.createElement('li'), l = document.createElement('a'); l.href = a.u; l.textContent = a.t; li.appendChild(l); if (a.d) li.appendChild(document.createTextNode(': ' + a.d)); ul.appendChild(li); });
     host.appendChild(ul);

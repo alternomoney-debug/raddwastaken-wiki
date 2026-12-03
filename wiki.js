@@ -57,6 +57,49 @@
     if (!known[slug(h)]) { a.classList.add('new'); a.title = 'No article yet'; }
   });
 
+  var file = (location.pathname.split('/').pop() || 'index').replace(/\.html$/, '') || 'index';
+  var REPO = 'https://github.com/alternomoney-debug/raddwastaken-wiki';
+  var me = known[file];
+
+  // tabs above the title, like Wikipedia. Talk goes to the Discord, Edit and View history go to GitHub.
+  if (!main.hasAttribute('data-no-tabs')){
+    var tabs = el('nav', 'wk-tabs'); tabs.setAttribute('aria-label', 'Page tools');
+    var left = el('div'), right = el('div');
+    function tab(group, label, href, on){ var a = el('a', on ? 'on' : '', label); a.href = href; if (/^https?:/.test(href)){ a.target = '_blank'; a.rel = 'noopener'; } group.appendChild(a); }
+    tab(left, file === 'index' ? 'Main page' : 'Article', '#top', true);
+    tab(left, 'Talk', 'https://discord.gg/j6ZrNMdA63');
+    tab(right, 'Read', '#top', true);
+    tab(right, 'Edit', REPO + '/edit/main/' + file + '.html');
+    tab(right, 'View history', REPO + '/commits/main/' + file + '.html');
+    tabs.appendChild(left); tabs.appendChild(right);
+    main.insertBefore(tabs, main.firstChild);
+  }
+
+  // footnotes: write <span class="cite">where it comes from</span> and it becomes a numbered [1]
+  var cites = main.querySelectorAll('span.cite');
+  if (cites.length){
+    var refs = [], index = {};
+    cites.forEach(function(c){
+      var text = c.innerHTML.trim(), n = index[text];
+      if (!n){ refs.push(text); n = index[text] = refs.length; }
+      var sup = el('sup', 'ref'), a = el('a', '', '[' + n + ']'); a.href = '#cite-' + n; sup.appendChild(a);
+      c.parentNode.replaceChild(sup, c);
+    });
+    var rh = el('h2', '', 'References'); rh.id = 'References';
+    var ol = el('ol', 'refs');
+    refs.forEach(function(r, i){ var li = el('li'); li.id = 'cite-' + (i + 1); li.innerHTML = r; ol.appendChild(li); });
+    main.appendChild(rh); main.appendChild(ol);
+  }
+
+  // categories bar at the bottom
+  var CATNAMES = { tlsi: 'The Long Shot Initiative', people: 'The Long Shot Initiative characters', ships: 'Ships in The Long Shot Initiative', science: 'Science in The Long Shot Initiative', places: 'Places in The Long Shot Initiative', rad: 'Rad\u2019s projects' };
+  if (me){
+    var cats = [me.cat].concat(me.cats || []), bar = el('div', 'catlinks');
+    bar.appendChild(el('b', '', 'Categories: '));
+    cats.forEach(function(c, i){ if (i) bar.appendChild(document.createTextNode(' | ')); var a = el('a', '', CATNAMES[c] || c); a.href = './#cat-' + c; bar.appendChild(a); });
+    main.appendChild(bar);
+  }
+
   // the "From Raddwiki" line under the title
   var h1 = main.querySelector('h1');
   if (h1 && !main.querySelector('.from')){ var f = el('p', 'from', 'From Raddwiki'); h1.parentNode.insertBefore(f, h1.nextSibling); }
@@ -87,4 +130,18 @@
   var all = el('a', '', 'All articles'); all.href = './#all'; p1.appendChild(all);
   foot.appendChild(p1);
   document.body.appendChild(foot);
+
+  // "This page was last edited on ...", from the page's latest change on GitHub
+  if (file !== '404' && window.fetch){
+    fetch('https://api.github.com/repos/alternomoney-debug/raddwastaken-wiki/commits?per_page=1&path=' + encodeURIComponent(file + '.html'))
+      .then(function(r){ return r.ok ? r.json() : []; })
+      .then(function(list){
+        if (!list.length) return;
+        var d = new Date(list[0].commit.committer.date);
+        var M = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+        var pad = function(x){ return (x < 10 ? '0' : '') + x; };
+        var p0 = el('p', '', 'This page was last edited on ' + d.getUTCDate() + ' ' + M[d.getUTCMonth()] + ' ' + d.getUTCFullYear() + ', at ' + pad(d.getUTCHours()) + ':' + pad(d.getUTCMinutes()) + ' (UTC).');
+        foot.insertBefore(p0, foot.firstChild);
+      }).catch(function(){});
+  }
 })();

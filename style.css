@@ -81,6 +81,17 @@ table.wikitable{ border-collapse: collapse; margin: 6px 0 20px; font-size: 15px;
 .mp-box ul{ margin: 0; padding-left: 20px; }
 .mp-box li{ margin: 0 0 6px; }
 
+/* tabs, footnotes, categories */
+.wk-tabs{ display: flex; justify-content: space-between; gap: 12px; margin: 0 0 14px; font-size: 14px; border-bottom: 1px solid var(--line-soft); }
+.wk-tabs div{ display: flex; gap: 2px; }
+.wk-tabs a{ padding: 6px 10px; color: var(--link); }
+.wk-tabs a.on{ color: var(--text); border-bottom: 2px solid var(--text); margin-bottom: -1px; }
+sup.ref{ font-size: 11px; line-height: 0; margin-left: 1px; }
+ol.refs{ margin: 0 0 18px; padding-left: 26px; font-size: 14px; color: var(--muted); }
+ol.refs li{ margin: 0 0 5px; }
+ol.refs li:target{ background: var(--head); }
+.catlinks{ clear: both; margin: 28px 0 0; padding: 8px 12px; border: 1px solid var(--line); background: var(--box); font-size: 14px; }
+
 /* footer */
 .wk-foot{ padding: 18px clamp(16px, 3vw, 48px) 40px; border-top: 1px solid var(--line-soft); color: var(--muted); font-size: 13px; }
 .wk-foot a{ color: var(--muted); text-decoration: underline; }
