@@ -58,7 +58,7 @@
   }
   block('Navigation', [['Main page', './'], ['All articles', './#all'], ['Random article', '#random']]);
   groups.forEach(function(g){
-    block(g.name, g.cats.filter(function(c){ return list.some(function(a){ return a.cat === c[0]; }); }).map(function(c){ return [c[1], './#cat-' + c[0]]; }));
+    block(groups.length === 1 ? 'Categories' : g.name, g.cats.filter(function(c){ return list.some(function(a){ return a.cat === c[0]; }); }).map(function(c){ return [c[1], './#cat-' + c[0]]; }));
   });
   top.appendChild(menu);
   menuBtn.addEventListener('click', function(e){ e.stopPropagation(); menu.hidden = !menu.hidden; menuBtn.setAttribute('aria-expanded', String(!menu.hidden)); });
@@ -132,18 +132,18 @@
   // spoilers. A "Story events" section stays hidden until the reader taps the button.
   // Inside any paragraph, <span class="spoiler">text</span> is blacked out until tapped.
   main.querySelectorAll('h2').forEach(function(h){
-    if (!/^Story events/.test(h.textContent)) return;
+    var ep = /^Story events/.test(h.textContent); if (!ep && !/\(spoilers\)$/.test(h.textContent.trim())) return;
     var parts = [], n = h.nextElementSibling;
     while (n && n.tagName !== 'H2' && !n.classList.contains('catlinks')){ parts.push(n); n = n.nextElementSibling; }
     if (!parts.length) return;
-    var sbox = el('div', 'spoil-box'), btn = el('button', 'spoil-btn', 'Show story events'), hidden = el('div', 'spoil-in');
+    var sbox = el('div', 'spoil-box'), btn = el('button', 'spoil-btn', ep ? 'Show story events' : 'Show spoilers'), hidden = el('div', 'spoil-in');
     btn.type = 'button'; btn.setAttribute('aria-expanded', 'false');
-    sbox.appendChild(el('p', '', 'This section reveals what happens in the episodes.'));
+    sbox.appendChild(el('p', '', ep ? 'This section reveals what happens in the episodes.' : 'This section contains spoilers.'));
     h.parentNode.insertBefore(sbox, parts[0]); sbox.appendChild(btn); sbox.appendChild(hidden);
     parts.forEach(function(x){ hidden.appendChild(x); }); hidden.hidden = true;
     btn.addEventListener('click', function(){
       var open = hidden.hidden; hidden.hidden = !open;
-      btn.textContent = open ? 'Hide story events' : 'Show story events'; btn.setAttribute('aria-expanded', String(open));
+      btn.textContent = (open ? 'Hide ' : 'Show ') + (ep ? 'story events' : 'spoilers'); btn.setAttribute('aria-expanded', String(open));
     });
   });
   main.querySelectorAll('.spoiler').forEach(function(sp){
@@ -154,7 +154,7 @@
   });
 
   // categories bar at the bottom
-  var CATNAMES = { tlsi: 'The Long Shot Initiative', people: 'People of the Long Shot Initiative', ships: 'Spacecraft', science: 'Science', places: 'Places in space', world: 'Wask-ki', wirwi: 'Was It Really Worth It?', wpeople: 'Was It Really Worth It? characters', rad: 'Real life' };
+  var CATNAMES = {}; groups.forEach(function(g){ g.cats.forEach(function(c){ CATNAMES[c[0]] = c[1]; }); });
   if (me){
     var cats = [me.cat].concat(me.cats || []), bar = el('div', 'catlinks');
     bar.appendChild(el('b', '', 'Categories: '));
@@ -193,8 +193,8 @@
     var after = h1;
     if (tabs){ h1.parentNode.insertBefore(tabs, after.nextSibling); after = tabs; }
     if (!main.querySelector('.from')){
-      var g = me && groupOf[me.cat];
-      var f = el('p', 'from', g && g.key === 'universe' ? 'From Raddwiki, the encyclopedia of Wask-ki' : 'From Raddwiki, the free encyclopedia');
+      var outside = !me || /\((NILA|RL)\)$/.test(me.t) || me.cat === 'rad' || me.cat === 'wirwi' || me.cat === 'wpeople';
+      var f = el('p', 'from', outside ? 'From Raddwiki, the free encyclopedia' : 'From Raddwiki, the encyclopedia of Wask-ki');
       h1.parentNode.insertBefore(f, after.nextSibling);
     }
   } else if (tabs) main.insertBefore(tabs, main.firstChild);

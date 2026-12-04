@@ -130,6 +130,8 @@ ul.plain li, ol.plain li{ margin-bottom: .1em; }
 blockquote{ margin: 0 0 1em; padding: 4px 0 4px 18px; border-left: 3px solid var(--line); color: var(--muted); }
 sup.dubious{ font-size: 11px; line-height: 0; margin-left: 1px; color: var(--muted); cursor: help; }
 
+.hatnote.mark-note{ font-style: normal; }
+
 /* infobox */
 .infobox{ float: right; clear: right; width: 22em; margin: .3em 0 1em 1.4em; padding: 3px; border: 1px solid var(--line); background: var(--box); font-size: 88%; line-height: 1.5; }
 .infobox .ib-title{ padding: 4px 8px; text-align: center; font-weight: 700; font-size: 125%; background: var(--head); }

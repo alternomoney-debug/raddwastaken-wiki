@@ -23,22 +23,22 @@ window.ARTICLES = [
   { t: "Asimov system", u: "Asimov_system", d: "ASI-06A, where the Vanguard went", cat: "places", also: ["ASI-06A", "Asimov-09D", "Bejors (planet)", "Stephfren line"] },
   { t: "Port Jiji", u: "Port_Jiji", d: "Harbor city in the Jiji province", cat: "world" },
   { t: "Argon Industries", u: "Argon_Industries", d: "The company that feeds, powers and builds Wask-ki", cat: "world", also: ["LSI Division", "T.A.S.C.", "Argon Transport Division"] },
-  { t: "Was It Really Worth It?", u: "Was_It_Really_Worth_It", d: "The animated series by Rad", cat: "wirwi", also: ["WIRWI", "Diabolus Ex Machina", "I Don't See You Getting Far Here"] },
-  { t: "List of Was It Really Worth It? characters", u: "List_of_WIRWI_characters", d: "Everyone in the series", cat: "wirwi", also: ["Kyru-Lu", "Simon Paul", "Chester Kelius"] },
-  { t: "Antle Emili Bernard", u: "Antle_Emili_Bernard", d: "Narrator, porter in Port Jiji", cat: "wpeople", also: ["Antle"] },
-  { t: "Mattio Emili Bernard", u: "Mattio_Emili_Bernard", d: "Antle's father, designer of the dam", cat: "wpeople", also: ["Mattio"] },
-  { t: "Kyru-Li Benzads", u: "Kyru-Li_Benzads", d: "Head of Argon Industries", cat: "wpeople", also: ["Kyru"] },
-  { t: "Lewis", u: "Lewis", d: "Antle's brother, mayor of Awti-Kmtn", cat: "wpeople" },
-  { t: "So'sep", u: "Sosep", d: "Antle's older brother", cat: "wpeople", also: ["Sosep"] },
-  { t: "Antle's mother", u: "Antles_mother", d: "Antle's mother", cat: "wpeople" },
-  { t: "Nana", u: "Nana", d: "The woman who raised Antle", cat: "wpeople" },
-  { t: "Kyru-Lo", u: "Kyru-Lo", d: "Kyru-Li's son, a Dreamer", cat: "wpeople" },
-  { t: "Jakeb Pitu", u: "Jakeb_Pitu", d: "Runs Port Jiji for Argon", cat: "wpeople", also: ["Pitu"] },
-  { t: "Kenji Purnomo", u: "Kenji_Purnomo", d: "Argon food board", cat: "wpeople" },
-  { t: "Warren Sawchuk", u: "Warren_Sawchuk", d: "Commander of LP Defense Solutions", cat: "wpeople" },
-  { t: "Lu'i", u: "Lui", d: "A Dreamer who can teleport and time travel", cat: "wpeople", also: ["Lui"] },
-  { t: "Niko", u: "Niko", d: "A Dreamer with a railgun", cat: "wpeople" },
-  { t: "Sala Lopelt", u: "Sala_Lopelt", d: "A young man in Port Jiji", cat: "wpeople", also: ["Sala"] },
+  { t: "Was It Really Worth It? (RL)", u: "Was_It_Really_Worth_It", d: "The animated series by Rad", cat: "wirwi", also: ["WIRWI", "Diabolus Ex Machina", "I Don't See You Getting Far Here"] },
+  { t: "List of Was It Really Worth It? characters (NILA)", u: "List_of_WIRWI_characters", d: "Everyone in the series", cat: "wirwi", also: ["Kyru-Lu", "Simon Paul", "Chester Kelius"] },
+  { t: "Antle Emili Bernard (NILA)", u: "Antle_Emili_Bernard", d: "Narrator, porter in Port Jiji", cat: "wpeople", also: ["Antle"] },
+  { t: "Mattio Emili Bernard", u: "Mattio_Emili_Bernard", d: "Designer of the Harbor Reclamation dam", cat: "people", also: ["Mattio"] },
+  { t: "Kyru-Li Benzads", u: "Kyru-Li_Benzads", d: "Head of Argon Industries", cat: "people", also: ["Kyru"] },
+  { t: "Lewis (NILA)", u: "Lewis", d: "Antle's brother, mayor of Awti-Kmtn", cat: "wpeople" },
+  { t: "So'sep (NILA)", u: "Sosep", d: "Antle's older brother", cat: "wpeople", also: ["Sosep"] },
+  { t: "Antle's mother (NILA)", u: "Antles_mother", d: "Antle's mother", cat: "wpeople" },
+  { t: "Nana (NILA)", u: "Nana", d: "The woman who raised Antle", cat: "wpeople" },
+  { t: "Kyru-Lo", u: "Kyru-Lo", d: "Kyru-Li's son, a Dreamer", cat: "people" },
+  { t: "Jakeb Pitu", u: "Jakeb_Pitu", d: "Runs Port Jiji for Argon", cat: "people", also: ["Pitu"] },
+  { t: "Kenji Purnomo", u: "Kenji_Purnomo", d: "Argon food board", cat: "people" },
+  { t: "Warren Sawchuk", u: "Warren_Sawchuk", d: "Commander of LP Defense Solutions", cat: "people" },
+  { t: "Lu'i", u: "Lui", d: "A Dreamer who can teleport and time travel", cat: "people", also: ["Lui"] },
+  { t: "Niko", u: "Niko", d: "A Dreamer with a railgun", cat: "people" },
+  { t: "Sala Lopelt (NILA)", u: "Sala_Lopelt", d: "A young man in Port Jiji", cat: "wpeople", also: ["Sala"] },
   { t: "Harbor Reclamation dam", u: "Harbor_Reclamation_dam", d: "The dam that broke in 2011", cat: "world", also: ["TL-21", "W.A.M. TL-21", "Vetirous Fisheries"] },
   { t: "Ferin", u: "Ferin", d: "The people of Wask-ki and their species", cat: "world", also: ["Vaskir", "Canis Vulpes", "Canis Lupus", "Feline", "Thylacine", "Species", "Rumham", "Luzoir", "Anoir", "Qurai"] },
   { t: "Air-Arc", u: "Air-Arc", d: "Argon's anti-gravity security vehicles", cat: "world", also: ["Air Arc"] },
@@ -47,11 +47,11 @@ window.ARTICLES = [
   { t: "The Wanderer", u: "The_Wanderer", d: "The blue star people used to blame for the cold", cat: "world", also: ["E'nusit Ala'suinu"] },
   { t: "DR3MR", u: "DR3MR", d: "Argon's ability chip program", cat: "world", also: ["Dreamer", "ATAW", "Anytime, Anywhere"] },
   { t: "Faraday", u: "Faraday", d: "Argon's orbital solar mirrors", cat: "world", also: ["Day Star", "Day-Star", "CenturyStar", "Orbital shift"] },
-  { t: "The Long Shot Initiative (real world)", u: "TLSI_real_world", d: "The real book by Rad and Reza", cat: "rad", also: ["Rad and Reza", "Audiobook", "Project Hail Mary"] },
-  { t: "House on the Bluff", u: "House_on_the_Bluff", d: "Rad's band", cat: "rad" },
-  { t: "Fleet War", u: "Fleet_War", d: "Online naval game for up to 8 players", cat: "rad" },
-  { t: "Battleship (raddwastaken.art)", u: "Battleship", d: "Classic Battleship, against a bot or a friend", cat: "rad" },
-  { t: "raddwastaken.art", u: "raddwastaken_art", d: "Rad's website", cat: "rad" }
+  { t: "The Long Shot Initiative (RL)", u: "TLSI_real_world", d: "The real book by Rad and Reza", cat: "rad", also: ["Rad and Reza", "Audiobook", "Project Hail Mary"] },
+  { t: "House on the Bluff (RL)", u: "House_on_the_Bluff", d: "Rad's band", cat: "rad" },
+  { t: "Fleet War (RL)", u: "Fleet_War", d: "Online naval game for up to 8 players", cat: "rad" },
+  { t: "Battleship (RL)", u: "Battleship", d: "Classic Battleship, against a bot or a friend", cat: "rad" },
+  { t: "raddwastaken.art (RL)", u: "raddwastaken_art", d: "Rad's website", cat: "rad" }
 ];
 
 /*
@@ -59,7 +59,5 @@ window.ARTICLES = [
     key: used in links (./#g-tlsi)   name: what it shows   cats: which cat values belong to it, with their headings
 */
 window.GROUPS = [
-  { key: "universe", name: "WIRWI/TLSI Universe", cats: [["tlsi", "The Long Shot Initiative"], ["people", "People"], ["ships", "Ships"], ["science", "Science"], ["places", "Places in space"], ["world", "Wask-ki"]] },
-  { key: "wirwi", name: "Was It Really Worth It?", cats: [["wirwi", "The series"], ["wpeople", "Characters"]] },
-  { key: "rad", name: "Real Life", cats: [["rad", "Rad\u2019s work"]] }
+  { key: "all", name: "All articles", cats: [["tlsi", "The Long Shot Initiative"], ["people", "People"], ["ships", "Spacecraft"], ["science", "Science"], ["places", "Places in space"], ["world", "Wask-ki"], ["wirwi", "Was It Really Worth It?"], ["wpeople", "Was It Really Worth It? characters (NILA)"], ["rad", "Real life (RL)"]] }
 ];

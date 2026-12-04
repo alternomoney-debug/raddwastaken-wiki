@@ -10,7 +10,7 @@
 <body>
 <main data-no-toc>
   <h1>Welcome to Raddwiki</h1>
-  <p class="from">Raddwiki covers <a href="#g-universe">the world of Wask-ki</a>, written the way a Ferin would write it, the animated series <a href="#g-wirwi">Was It Really Worth It?</a>, and <a href="#g-rad">Rad’s real-life work</a>.</p>
+  <p class="from">Raddwiki is the encyclopedia of Wask-ki, written the way a Ferin would write it. Pages marked <b>(NILA)</b>, not in lore article, are about people nobody inside the world would write about, so they are written from outside it. Pages marked <b>(RL)</b> are about real life: the real books, the show, and the people who make them.</p>
 
   <div class="mp-grid">
     <section class="mp-box">
@@ -40,15 +40,11 @@
 <script src="articles.js"></script>
 <script>
 (function(){
-  var INTRO = {
-    universe: 'Wask-ki, its people, and the Long Shot Initiative, written from inside the world.',
-    wirwi: 'An animated series by Rad, set in Port Jiji in 2019. A porter named Antle tells the story of the day the dam broke.',
-    rad: 'The real people and projects behind it all.'
-  };
+  var INTRO = {};
   var host = document.getElementById('all');
   GROUPS.forEach(function(g){
     var h = document.createElement('h2'); h.textContent = g.name; h.id = 'g-' + g.key; host.appendChild(h);
-    var p = document.createElement('p'); p.innerHTML = INTRO[g.key] || ''; host.appendChild(p);
+    if (INTRO[g.key]){ var p = document.createElement('p'); p.innerHTML = INTRO[g.key]; host.appendChild(p); }
     g.cats.forEach(function(c){
       var items = ARTICLES.filter(function(a){ return a.cat === c[0]; }); if (!items.length) return;
       var h3 = document.createElement('h3'); h3.textContent = c[1]; h3.id = 'cat-' + c[0]; host.appendChild(h3);
