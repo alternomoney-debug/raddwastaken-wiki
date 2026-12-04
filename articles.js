@@ -1,6 +1,7 @@
 /*
   EVERY ARTICLE ON RADDWIKI. One line per article.
     t: the title   u: the file name without .html   d: a short description for search
+    show: the file of the page's Show info version, if it has one
     cat: which list it shows under on the main page   also: other names search should find
   To add an article: make NewName.html (copy any article), then add a line here.
 */
@@ -26,18 +27,18 @@ window.ARTICLES = [
   { t: "Was It Really Worth It? (RL)", u: "Was_It_Really_Worth_It", d: "The animated series by Rad", cat: "wirwi", also: ["WIRWI", "Diabolus Ex Machina", "I Don't See You Getting Far Here"] },
   { t: "List of Was It Really Worth It? characters (NILA)", u: "List_of_WIRWI_characters", d: "Everyone in the series", cat: "wirwi", also: ["Kyru-Lu", "Simon Paul", "Chester Kelius"] },
   { t: "Antle Emili Bernard (NILA)", u: "Antle_Emili_Bernard", d: "Narrator, porter in Port Jiji", cat: "wpeople", also: ["Antle"] },
-  { t: "Mattio Emili Bernard", u: "Mattio_Emili_Bernard", d: "Designer of the Harbor Reclamation dam", cat: "people", also: ["Mattio"] },
-  { t: "Kyru-Li Benzads", u: "Kyru-Li_Benzads", d: "Head of Argon Industries", cat: "people", also: ["Kyru"] },
-  { t: "Lewis", u: "Lewis", d: "Mayor of Awti-Kmtn", cat: "people" },
+  { t: "Mattio Emili Bernard", u: "Mattio_Emili_Bernard", show: "Mattio_Emili_Bernard_show", d: "Designer of the Harbor Reclamation dam", cat: "people", also: ["Mattio"] },
+  { t: "Kyru-Li Benzads", u: "Kyru-Li_Benzads", show: "Kyru-Li_Benzads_show", d: "Head of Argon Industries", cat: "people", also: ["Kyru"] },
+  { t: "Lewis", u: "Lewis", show: "Lewis_show", d: "Mayor of Awti-Kmtn", cat: "people" },
   { t: "So'sep (NILA)", u: "Sosep", d: "Antle's older brother", cat: "wpeople", also: ["Sosep"] },
   { t: "Antle's mother (NILA)", u: "Antles_mother", d: "Antle's mother", cat: "wpeople" },
   { t: "Nana (NILA)", u: "Nana", d: "The woman who raised Antle", cat: "wpeople" },
-  { t: "Kyru-Lo", u: "Kyru-Lo", d: "Kyru-Li's son, a Dreamer", cat: "people" },
-  { t: "Jakeb Pitu", u: "Jakeb_Pitu", d: "Runs Port Jiji for Argon", cat: "people", also: ["Pitu"] },
-  { t: "Kenji Purnomo", u: "Kenji_Purnomo", d: "Argon food board", cat: "people" },
-  { t: "Warren Sawchuk", u: "Warren_Sawchuk", d: "Commander of LP Defense Solutions", cat: "people" },
-  { t: "Lu'i", u: "Lui", d: "A Dreamer who can teleport and time travel", cat: "people", also: ["Lui"] },
-  { t: "Niko", u: "Niko", d: "A Dreamer with a railgun", cat: "people" },
+  { t: "Kyru-Lo", u: "Kyru-Lo", show: "Kyru-Lo_show", d: "Kyru-Li's son, a Dreamer", cat: "people" },
+  { t: "Jakeb Pitu", u: "Jakeb_Pitu", show: "Jakeb_Pitu_show", d: "Runs Port Jiji for Argon", cat: "people", also: ["Pitu"] },
+  { t: "Kenji Purnomo", u: "Kenji_Purnomo", show: "Kenji_Purnomo_show", d: "Argon food board", cat: "people" },
+  { t: "Warren Sawchuk", u: "Warren_Sawchuk", show: "Warren_Sawchuk_show", d: "Commander of LP Defense Solutions", cat: "people" },
+  { t: "Lu'i", u: "Lui", show: "Lui_show", d: "A Dreamer who can teleport and time travel", cat: "people", also: ["Lui"] },
+  { t: "Niko", u: "Niko", show: "Niko_show", d: "A Dreamer with a railgun", cat: "people" },
   { t: "Sala Lopelt (NILA)", u: "Sala_Lopelt", d: "A young man in Port Jiji", cat: "wpeople", also: ["Sala"] },
   { t: "Harbor Reclamation dam", u: "Harbor_Reclamation_dam", d: "The dam that broke in 2011", cat: "world", also: ["TL-21", "W.A.M. TL-21", "Vetirous Fisheries"] },
   { t: "Ferin", u: "Ferin", d: "The people of Wask-ki and their species", cat: "world", also: ["Vaskir", "Canis Vulpes", "Canis Lupus", "Feline", "Thylacine", "Species", "Rumham", "Luzoir", "Anoir", "Qurai"] },

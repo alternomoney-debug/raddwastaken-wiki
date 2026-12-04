@@ -13,7 +13,7 @@
   function slug(u){ return (u || '').replace(/^\.\//, '').replace(/\.html$/, '').split(/[?#]/)[0]; }
   function load(k, d){ try { return localStorage.getItem('rw-' + k) || d; } catch(e){ return d; } }
   function save(k, v){ try { localStorage.setItem('rw-' + k, v); } catch(e){} }
-  var known = {}; list.forEach(function(a){ known[a.u] = a; });
+  var known = {}; list.forEach(function(a){ known[a.u] = a; if (a.show) known[a.show] = a; });
   var groupOf = {}; groups.forEach(function(g){ g.cats.forEach(function(c){ groupOf[c[0]] = g; }); });
 
   // appearance settings, saved per browser
@@ -24,6 +24,7 @@
   var file = (location.pathname.split('/').pop() || 'index').replace(/\.html$/, '') || 'index';
   var REPO = 'https://github.com/alternomoney-debug/raddwastaken-wiki';
   var me = known[file];
+  var isShow = !!(me && me.show === file);
 
   // ---------- header: menu button, logo, search, links ----------
   var top = el('header', 'wk-top');
@@ -182,7 +183,8 @@
     tabs = el('nav', 'wk-tabs'); tabs.setAttribute('aria-label', 'Page tools');
     var left = el('div'), right = el('div');
     var tab = function(group, label, href, on){ var a = el('a', on ? 'on' : '', label); a.href = href; if (/^https?:/.test(href)){ a.target = '_blank'; a.rel = 'noopener'; } group.appendChild(a); };
-    tab(left, file === 'index' ? 'Main page' : 'Article', '#top', true);
+    if (me && me.show){ tab(left, 'Article', isShow ? me.u : '#top', !isShow); tab(left, 'Show info', isShow ? '#top' : me.show, isShow); }
+    else tab(left, file === 'index' ? 'Main page' : 'Article', '#top', true);
     tab(left, 'Talk', 'https://discord.gg/j6ZrNMdA63');
     tab(right, 'Read', '#top', true);
     tab(right, 'Edit', REPO + '/edit/main/' + file + '.html');
@@ -193,7 +195,7 @@
     var after = h1;
     if (tabs){ h1.parentNode.insertBefore(tabs, after.nextSibling); after = tabs; }
     if (!main.querySelector('.from')){
-      var outside = !me || /\((NILA|RL)\)$/.test(me.t) || me.cat === 'rad' || me.cat === 'wirwi' || me.cat === 'wpeople';
+      var outside = !me || isShow || /\((NILA|RL)\)$/.test(me.t) || me.cat === 'rad' || me.cat === 'wirwi' || me.cat === 'wpeople';
       var f = el('p', 'from', outside ? 'From Raddwiki, the free encyclopedia' : 'From Raddwiki, the encyclopedia of Wask-ki');
       h1.parentNode.insertBefore(f, after.nextSibling);
     }
