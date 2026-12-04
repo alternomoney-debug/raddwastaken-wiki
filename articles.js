@@ -5,9 +5,9 @@
   To add an article: make NewName.html (copy any article), then add a line here.
 */
 window.ARTICLES = [
-  { t: "The Long Shot Initiative", u: "The_Long_Shot_Initiative", d: "The book by Rad and Reza", cat: "tlsi", also: ["TLSI"] },
-  { t: "List of The Long Shot Initiative characters", u: "List_of_characters", d: "Everyone in the book", cat: "tlsi", also: ["El'kian", "Aria", "Nelson", "Maslin Corwin", "Marsh Okonjo", "Petryn Draven", "Wyaine", "Kalen", "Lev Karpov", "Sari Wijaya", "Freja Lund", "Han Wei", "Marcus Teague", "Stephfren Asimov"] },
-  { t: "Ethyn Vasek", u: "Ethyn_Vasek", d: "Narrator, secondary scientist", cat: "people" },
+  { t: "The Long Shot Initiative", u: "The_Long_Shot_Initiative", d: "Argon's mission to stop the Phengoclept", cat: "tlsi", also: ["TLSI", "LSI"] },
+  { t: "List of people in the Long Shot Initiative", u: "List_of_characters", d: "Everyone involved in the mission", cat: "tlsi", also: ["El'kian", "Aria", "Nelson", "Maslin Corwin", "Marsh Okonjo", "Petryn Draven", "Wyaine", "Kalen", "Lev Karpov", "Sari Wijaya", "Freja Lund", "Han Wei", "Marcus Teague", "Stephfren Asimov"] },
+  { t: "Ethyn Vasek", u: "Ethyn_Vasek", d: "Secondary scientist, Vanguard MK1; wrote the account of the mission", cat: "people" },
   { t: "Jinzhou Kenzo", u: "Jinzhou_Kenzo", d: "Software engineer, Vanguard MK1", cat: "people" },
   { t: "Priya Emili Y'shari", u: "Yshari", d: "The researcher the line is named after", cat: "people", also: ["Yshari", "Y'shari"] },
   { t: "Bejors", u: "Bejors", d: "Lead scientist, Vanguard MK1", cat: "people" },
@@ -20,8 +20,8 @@ window.ARTICLES = [
   { t: "Wask-ki", u: "Wask-ki", d: "The home planet", cat: "world", also: ["Kanada", "Kanadia", "Kanadian Commonwealth", "Arktos"] },
   { t: "Nakuet", u: "Nakuet", d: "The sun of Wask-ki", cat: "world" },
   { t: "Aluk'", u: "Aluk", d: "Where the Phengoclept breed", cat: "places", also: ["Aluk"] },
-  { t: "Asimov system", u: "Asimov_system", d: "ASI-06A, where the Vanguard goes", cat: "places", also: ["ASI-06A", "Asimov-09D", "Bejors (planet)", "Stephfren line"] },
-  { t: "Port Jiji", u: "Port_Jiji", d: "The harbor city in both stories", cat: "world" },
+  { t: "Asimov system", u: "Asimov_system", d: "ASI-06A, where the Vanguard went", cat: "places", also: ["ASI-06A", "Asimov-09D", "Bejors (planet)", "Stephfren line"] },
+  { t: "Port Jiji", u: "Port_Jiji", d: "Harbor city in the Jiji province", cat: "world" },
   { t: "Argon Industries", u: "Argon_Industries", d: "The company that feeds, powers and builds Wask-ki", cat: "world", also: ["LSI Division", "T.A.S.C.", "Argon Transport Division"] },
   { t: "Was It Really Worth It?", u: "Was_It_Really_Worth_It", d: "The animated series by Rad", cat: "wirwi", also: ["WIRWI", "Diabolus Ex Machina", "I Don't See You Getting Far Here"] },
   { t: "List of Was It Really Worth It? characters", u: "List_of_WIRWI_characters", d: "Everyone in the series", cat: "wirwi", also: ["Kyru-Lu", "Simon Paul", "Chester Kelius"] },
@@ -39,14 +39,15 @@ window.ARTICLES = [
   { t: "Lu'i", u: "Lui", d: "A Dreamer who can teleport and time travel", cat: "wpeople", also: ["Lui"] },
   { t: "Niko", u: "Niko", d: "A Dreamer with a railgun", cat: "wpeople" },
   { t: "Sala Lopelt", u: "Sala_Lopelt", d: "A young man in Port Jiji", cat: "wpeople", also: ["Sala"] },
-  { t: "Harbor Reclamation dam", u: "Harbor_Reclamation_dam", d: "The dam that broke in 2011", cat: "wirwi", also: ["TL-21", "W.A.M. TL-21", "Vetirous Fisheries"] },
+  { t: "Harbor Reclamation dam", u: "Harbor_Reclamation_dam", d: "The dam that broke in 2011", cat: "world", also: ["TL-21", "W.A.M. TL-21", "Vetirous Fisheries"] },
   { t: "Ferin", u: "Ferin", d: "The people of Wask-ki and their species", cat: "world", also: ["Vaskir", "Canis Vulpes", "Canis Lupus", "Feline", "Thylacine", "Species", "Rumham", "Luzoir", "Anoir", "Qurai"] },
   { t: "Air-Arc", u: "Air-Arc", d: "Argon's anti-gravity security vehicles", cat: "world", also: ["Air Arc"] },
   { t: "LP Defense Solutions", u: "LP_Defense_Solutions", d: "Argon's security branch", cat: "world", also: ["LP Defense", "Argon Militia", "Dodgeball rule"] },
   { t: "Mark (currency)", u: "Mark", d: "Kanadian money: marks, kopecks and rubles", cat: "world", also: ["Kopeck", "Ruble", "Money", "KAD", "Nickel"] },
-  { t: "The Wanderer", u: "The_Wanderer", d: "The blue star most people blame for the cold", cat: "world", also: ["E'nusit Ala'suinu"] },
+  { t: "The Wanderer", u: "The_Wanderer", d: "The blue star people used to blame for the cold", cat: "world", also: ["E'nusit Ala'suinu"] },
   { t: "DR3MR", u: "DR3MR", d: "Argon's ability chip program", cat: "world", also: ["Dreamer", "ATAW", "Anytime, Anywhere"] },
   { t: "Faraday", u: "Faraday", d: "Argon's orbital solar mirrors", cat: "world", also: ["Day Star", "Day-Star", "CenturyStar", "Orbital shift"] },
+  { t: "The Long Shot Initiative (real world)", u: "TLSI_real_world", d: "The real book by Rad and Reza", cat: "rad", also: ["Rad and Reza", "Audiobook", "Project Hail Mary"] },
   { t: "House on the Bluff", u: "House_on_the_Bluff", d: "Rad's band", cat: "rad" },
   { t: "Fleet War", u: "Fleet_War", d: "Online naval game for up to 8 players", cat: "rad" },
   { t: "Battleship (raddwastaken.art)", u: "Battleship", d: "Classic Battleship, against a bot or a friend", cat: "rad" },
@@ -58,8 +59,7 @@ window.ARTICLES = [
     key: used in links (./#g-tlsi)   name: what it shows   cats: which cat values belong to it, with their headings
 */
 window.GROUPS = [
-  { key: "tlsi", name: "The Long Shot Initiative", cats: [["tlsi", "The book"], ["people", "Characters"], ["ships", "Ships"], ["science", "Science"], ["places", "Places"]] },
+  { key: "universe", name: "WIRWI/TLSI Universe", cats: [["tlsi", "The Long Shot Initiative"], ["people", "People"], ["ships", "Ships"], ["science", "Science"], ["places", "Places in space"], ["world", "Wask-ki"]] },
   { key: "wirwi", name: "Was It Really Worth It?", cats: [["wirwi", "The series"], ["wpeople", "Characters"]] },
-  { key: "world", name: "Wask-ki", cats: [["world", "The world both stories share"]] },
-  { key: "rad", name: "Rad’s projects", cats: [["rad", "Projects"]] }
+  { key: "rad", name: "Real Life", cats: [["rad", "Rad\u2019s work"]] }
 ];
