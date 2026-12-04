@@ -62,6 +62,7 @@ window.ARTICLES = [
   { t: "DR3MR", u: "DR3MR", d: "Argon's ability chip program", cat: "world", also: ["Dreamer", "ATAW", "Anytime, Anywhere"] },
   { t: "Faraday", u: "Faraday", d: "Argon's orbital solar mirrors", cat: "world", also: ["Day Star", "Day-Star", "CenturyStar", "Orbital shift"] },
   { t: "The Long Shot Initiative (RL)", u: "TLSI_real_world", d: "The real book by Rad and Reza", cat: "rad", also: ["Rad and Reza", "Audiobook", "Project Hail Mary"] },
+  { t: "Rad (RL)", u: "Rad", d: "Artist, animator, musician and modeler; makes all of this", cat: "rad", also: ["Radd", "Radd_Was_Taken"] },
   { t: "Caio (RL)", u: "Caio", d: "Coder and writer from Brazil, Rad's friend", cat: "rad", also: ["iamflakey", "Kaio", "Jarvis", "Kit Bodega", "Figura"] },
   { t: "Exoworo (RL)", u: "Exoworo", d: "Licensing and copyright agent for House on the Bluff", cat: "rad", also: ["Exo"] },
   { t: "House on the Bluff (RL)", u: "House_on_the_Bluff", d: "Rad's band", cat: "rad" },
