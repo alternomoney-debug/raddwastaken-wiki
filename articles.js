@@ -60,7 +60,7 @@ window.ARTICLES = [
   { t: "Mark (currency)", u: "Mark", d: "Kanadian money: marks, kopecks and rubles", cat: "world", also: ["Kopeck", "Ruble", "Money", "KAD", "Nickel"] },
   { t: "Voidwalk", u: "Voidwalk", d: "A name and logo from Wask-ki", cat: "world" },
   { t: "CenturyStar", u: "CenturyStar", d: "Faraday's ground-based sibling", cat: "world" },
-  { t: "Linyx Technologies", u: "Linyx", d: "Software company Argon absorbed in 2012", cat: "world", also: ["Linyx"] },
+  { t: "Linyx Technologies", u: "Linyx", d: "Argon's software partner, absorbed in 2012", cat: "world", also: ["Linyx", "Linyx Industrys", "Linyx x Argon"] },
   { t: "The Wanderer", u: "The_Wanderer", d: "The blue star people used to blame for the cold", cat: "world", also: ["E'nusit Ala'suinu"] },
   { t: "DR3MR", u: "DR3MR", d: "Argon's ability chip program", cat: "world", also: ["Dreamer", "ATAW", "Anytime, Anywhere"] },
   { t: "Faraday", u: "Faraday", d: "Argon's orbital solar mirrors", cat: "world", also: ["Day Star", "Day-Star", "Orbital shift"] },
