@@ -200,3 +200,8 @@ ol.refs li:target{ background: var(--head); }
   .wk-search{ order: 3; flex-basis: 100%; margin-left: 0; }
   .wk-user{ gap: 12px; }
 }
+
+/* logos in infoboxes and articles */
+.infobox img.logo, .infobox img.logo-dark{ width: calc(100% - 16px); margin: 8px; }
+img.logo-dark{ background: #14161a; padding: 14px; box-sizing: border-box; }
+main > img.logo.wide{ display: block; max-width: 520px; width: 100%; margin: .5em 0 1em; }
