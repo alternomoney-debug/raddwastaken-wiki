@@ -1,5 +1,5 @@
 /*
-  Raddwiki: adds the header, menu, search, contents, appearance settings and footer to every page.
+  WikiRadd: adds the header, menu, search, contents, appearance settings and footer to every page.
   An article page only needs:
     <main> ...the article... </main>
     <script src="articles.js"></script><script src="wiki.js"></script>
@@ -25,6 +25,9 @@
   var REPO = 'https://github.com/alternomoney-debug/raddwastaken-wiki';
   var me = known[file];
   var isShow = !!(me && me.show === file);
+  // in-world pages belong to Waskipedia; real life, the show, NILA and Show info pages belong to WikiRadd
+  var outside = !me || isShow || /\((NILA|RL)\)$/.test(me.t) || me.cat === 'rad' || me.cat === 'wirwi' || me.cat === 'wpeople';
+  var SITE = outside ? 'WikiRadd' : 'Waskipedia', TAG = outside ? 'The Radd encyclopedia' : 'The Wask-ki encyclopedia';
 
   // ---------- header: menu button, logo, search, links ----------
   var top = el('header', 'wk-top');
@@ -32,12 +35,12 @@
   menuBtn.innerHTML = '<svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M1 3h18v2H1zm0 6h18v2H1zm0 6h18v2H1z"/></svg>';
   top.appendChild(menuBtn);
   var logo = el('a', 'wk-logo'); logo.href = './';
-  logo.appendChild(el('span', 'wm', 'Raddwiki')); logo.appendChild(el('small', '', 'The Wask-ki encyclopedia'));
+  logo.appendChild(el('span', 'wm', SITE)); logo.appendChild(el('small', '', TAG));
   top.appendChild(logo);
 
   var search = el('form', 'wk-search'), box = el('input'), go = el('button', '', 'Search'), hits = el('ul');
   search.setAttribute('role', 'search');
-  box.type = 'search'; box.placeholder = 'Search Raddwiki'; box.setAttribute('aria-label', 'Search Raddwiki'); box.autocomplete = 'off';
+  box.type = 'search'; box.placeholder = 'Search ' + SITE; box.setAttribute('aria-label', 'Search ' + SITE); box.autocomplete = 'off';
   go.type = 'submit'; hits.hidden = true;
   search.appendChild(box); search.appendChild(go); search.appendChild(hits); top.appendChild(search);
 
@@ -176,7 +179,7 @@
     });
   }
 
-  // title, then tabs, then the "From Raddwiki" line, like Wikipedia
+  // title, then tabs, then the "From WikiRadd" line, like Wikipedia
   var h1 = main.querySelector('h1');
   var tabs = null;
   if (!main.hasAttribute('data-no-tabs')){
@@ -195,8 +198,7 @@
     var after = h1;
     if (tabs){ h1.parentNode.insertBefore(tabs, after.nextSibling); after = tabs; }
     if (!main.querySelector('.from')){
-      var outside = !me || isShow || /\((NILA|RL)\)$/.test(me.t) || me.cat === 'rad' || me.cat === 'wirwi' || me.cat === 'wpeople';
-      var f = el('p', 'from', outside ? 'From Raddwiki, the free encyclopedia' : 'From Raddwiki, the encyclopedia of Wask-ki');
+      var f = el('p', 'from', 'From ' + SITE + ', the ' + (outside ? 'Radd' : 'Wask-ki') + ' encyclopedia');
       h1.parentNode.insertBefore(f, after.nextSibling);
     }
   } else if (tabs) main.insertBefore(tabs, main.firstChild);
@@ -260,7 +262,7 @@
 
   // footer
   var foot = el('footer', 'wk-foot');
-  var p1 = el('p'); p1.appendChild(document.createTextNode('Raddwiki is part of '));
+  var p1 = el('p'); p1.appendChild(document.createTextNode('WikiRadd and Waskipedia are part of '));
   var site2 = el('a', '', 'raddwastaken.art'); site2.href = 'https://raddwastaken.art/'; p1.appendChild(site2);
   p1.appendChild(document.createTextNode('. '));
   var all = el('a', '', 'All articles'); all.href = './#all'; p1.appendChild(all);
