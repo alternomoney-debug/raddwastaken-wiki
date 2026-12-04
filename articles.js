@@ -43,7 +43,7 @@ window.ARTICLES = [
   { t: "Ferin", u: "Ferin", d: "The people of Wask-ki and their species", cat: "world", also: ["Vaskir", "Canis Vulpes", "Canis Lupus", "Feline", "Thylacine", "Species", "Rumham", "Luzoir", "Anoir", "Qurai"] },
   { t: "Air-Arc", u: "Air-Arc", d: "Argon's anti-gravity security vehicles", cat: "world", also: ["Air Arc"] },
   { t: "LP Defense Solutions", u: "LP_Defense_Solutions", d: "Argon's security branch", cat: "world", also: ["LP Defense", "Argon Militia", "Dodgeball rule"] },
-  { t: "Mark (currency)", u: "Mark", d: "Kanadian money: marks, kopecks and rubles", cat: "world", also: ["Kopeck", "Ruble", "Money"] },
+  { t: "Mark (currency)", u: "Mark", d: "Kanadian money: marks, kopecks and rubles", cat: "world", also: ["Kopeck", "Ruble", "Money", "KAD", "Nickel"] },
   { t: "The Wanderer", u: "The_Wanderer", d: "The blue star most people blame for the cold", cat: "world", also: ["E'nusit Ala'suinu"] },
   { t: "DR3MR", u: "DR3MR", d: "Argon's ability chip program", cat: "world", also: ["Dreamer", "ATAW", "Anytime, Anywhere"] },
   { t: "Faraday", u: "Faraday", d: "Argon's orbital solar mirrors", cat: "world", also: ["Day Star", "Day-Star", "CenturyStar", "Orbital shift"] },
