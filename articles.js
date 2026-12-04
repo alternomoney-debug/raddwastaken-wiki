@@ -62,6 +62,7 @@ window.ARTICLES = [
   { t: "DR3MR", u: "DR3MR", d: "Argon's ability chip program", cat: "world", also: ["Dreamer", "ATAW", "Anytime, Anywhere"] },
   { t: "Faraday", u: "Faraday", d: "Argon's orbital solar mirrors", cat: "world", also: ["Day Star", "Day-Star", "CenturyStar", "Orbital shift"] },
   { t: "The Long Shot Initiative (RL)", u: "TLSI_real_world", d: "The real book by Rad and Reza", cat: "rad", also: ["Rad and Reza", "Audiobook", "Project Hail Mary"] },
+  { t: "Caio (RL)", u: "Caio", d: "Rad's friend; voices and rendering on Was It Really Worth It?", cat: "rad", also: ["iamflakey"] },
   { t: "House on the Bluff (RL)", u: "House_on_the_Bluff", d: "Rad's band", cat: "rad" },
   { t: "Fleet War (RL)", u: "Fleet_War", d: "Online naval game for up to 8 players", cat: "rad" },
   { t: "Battleship (RL)", u: "Battleship", d: "Classic Battleship, against a bot or a friend", cat: "rad" },
