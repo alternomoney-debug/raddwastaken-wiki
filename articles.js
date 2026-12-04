@@ -28,7 +28,7 @@ window.ARTICLES = [
   { t: "Antle Emili Bernard (NILA)", u: "Antle_Emili_Bernard", d: "Narrator, porter in Port Jiji", cat: "wpeople", also: ["Antle"] },
   { t: "Mattio Emili Bernard", u: "Mattio_Emili_Bernard", d: "Designer of the Harbor Reclamation dam", cat: "people", also: ["Mattio"] },
   { t: "Kyru-Li Benzads", u: "Kyru-Li_Benzads", d: "Head of Argon Industries", cat: "people", also: ["Kyru"] },
-  { t: "Lewis (NILA)", u: "Lewis", d: "Antle's brother, mayor of Awti-Kmtn", cat: "wpeople" },
+  { t: "Lewis", u: "Lewis", d: "Mayor of Awti-Kmtn", cat: "people" },
   { t: "So'sep (NILA)", u: "Sosep", d: "Antle's older brother", cat: "wpeople", also: ["Sosep"] },
   { t: "Antle's mother (NILA)", u: "Antles_mother", d: "Antle's mother", cat: "wpeople" },
   { t: "Nana (NILA)", u: "Nana", d: "The woman who raised Antle", cat: "wpeople" },
