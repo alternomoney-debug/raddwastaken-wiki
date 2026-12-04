@@ -68,6 +68,7 @@ window.ARTICLES = [
   { t: "Rad (RL)", u: "Rad", d: "Artist, animator, musician and modeler; makes all of this", cat: "rad", also: ["Radd", "Radd_Was_Taken"] },
   { t: "Caio (RL)", u: "Caio", d: "Coder and writer from Brazil, Rad's friend", cat: "rad", also: ["iamflakey", "Kaio", "Jarvis", "Kit Bodega", "Figura"] },
   { t: "Exoworo (RL)", u: "Exoworo", d: "Licensing and copyright agent for House on the Bluff", cat: "rad", also: ["Exo"] },
+  { t: "Labirhin (RL)", u: "Labirhin", d: "Indonesian artist and animator who created Mau Makan Apa", cat: "rad", also: ["Mau Makan Apa", "MMA"] },
   { t: "House on the Bluff (RL)", u: "House_on_the_Bluff", d: "Rad's band", cat: "rad" },
   { t: "Fleet War (RL)", u: "Fleet_War", d: "Online naval game for up to 8 players", cat: "rad" },
   { t: "Battleship (RL)", u: "Battleship", d: "Classic Battleship, against a bot or a friend", cat: "rad" },
