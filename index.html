@@ -5,34 +5,73 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>WikiRadd</title>
 <meta name="description" content="WikiRadd, the wiki for The Long Shot Initiative, Was It Really Worth It?, and everything else on raddwastaken.art.">
-<link rel="stylesheet" href="style.css?v=c5efe4ca">
+<link rel="stylesheet" href="style.css?v=38e62cae">
 </head>
 <body>
 <main data-no-toc>
-  <h1>Welcome to WikiRadd</h1>
-  <p class="from">WikiRadd is the encyclopedia of everything Rad makes. Its pages about the world of Wask-ki make up <b>Waskipedia</b>, written the way a Ferin would write it. Pages marked <b>(NILA)</b>, not in lore article, are about people nobody inside the world would write about, so they are written from outside it. Pages marked <b>(RL)</b> are about real life: the real books, the show, and the people who make them.</p>
+  <h1 class="mp-title">Welcome to WikiRadd</h1>
+  <p class="from" hidden></p>
 
-  <div class="mp-grid">
-    <section class="mp-box">
-      <h2>Featured article</h2>
-      <div class="in">
-        <p><b><a href="The_Long_Shot_Initiative">The Long Shot Initiative</a></b> was the <a href="Argon_Industries">Argon Industries</a> mission sent to the <a href="Asimov_system">Asimov system</a> to stop the <a href="Phengoclept">Phengoclept</a>, the microorganism eating the light of <a href="Nakuet">Nakuet</a>. Its ship, the <a href="Vanguard_class#Vanguard_MK1">Vanguard MK1</a>, launched from Port Jiji in 2022.</p>
-        <p><a href="The_Long_Shot_Initiative">Read the article</a>, or <a href="https://raddwastaken.art/stories/tlsi/">read Ethyn Vasek's account</a>.</p>
-      </div>
-    </section>
-    <section class="mp-box">
-      <h2>Did you know</h2>
-      <div class="in">
-        <ul>
-          <li>A single <a href="Phengoclept">Phengoclept</a> cell, too small to see, holds enough energy to bring a cup of water most of the way to boiling.</li>
-          <li><a href="Jinzhou_Kenzo">Jinzhou</a>'s word for sock means "foot shirt".</li>
-          <li>The gas giant in the Asimov system is named after <a href="Bejors">a scientist who never saw it</a>.</li>
-          <li>For decades most people on Wask-ki blamed the cold on <a href="The_Wanderer">a blue star</a>, not on what was actually eating the sun.</li>
-          <li>The narrator of <a href="Was_It_Really_Worth_It">Was It Really Worth It?</a> can fit <a href="Antle_Emili_Bernard">everything he owns</a> in a book bag, a suitcase and one box.</li>
-          <li><a href="House_on_the_Bluff">House on the Bluff</a> is named after a house on a bluff on Cape Croker.</li>
-        </ul>
-      </div>
-    </section>
+  <div class="mp-welcome">
+    <div class="mp-welcome-title">Welcome to <a href="Rad">WikiRadd</a>,</div>
+    <div>the Radd encyclopedia, home of <a href="Wask-ki">Waskipedia</a>.</div>
+    <div class="mp-count"><span id="mp-count">0</span> articles in English</div>
+  </div>
+
+  <div class="mp-cols">
+    <div class="mp-col">
+      <section class="mp-box mp-green">
+        <h2>From today's featured article</h2>
+        <div class="in">
+          <figure class="mp-pic"><img src="images/tlsi-cover.webp" alt="The cover of The Long Shot Initiative"><figcaption>The cover of Ethyn Vasek's account</figcaption></figure>
+          <p><b><a href="The_Long_Shot_Initiative">The Long Shot Initiative</a></b> was the <a href="Argon_Industries">Argon Industries</a> mission sent to the <a href="Asimov_system">Asimov system</a> to stop the <a href="Phengoclept">Phengoclept</a>, a microorganism eating the light of <a href="Nakuet">Nakuet</a>. Its ship, the <a href="Vanguard_class#Vanguard_MK1">Vanguard MK1</a>, launched from <a href="Port_Jiji">Port Jiji</a> in 2022, three days after an <a href="Research_building_explosion">explosion</a> killed its original flight team. Two replacement scientists, <a href="Bejors">Bejors</a> and <a href="Ethyn_Vasek">Ethyn Vasek</a>, were drafted in their place. The mission went looking for whatever keeps the Phengoclept in check in another star system, and what it found changed the fate of <a href="Wask-ki">Wask-ki</a>. (<a href="The_Long_Shot_Initiative"><b><i>Full article...</i></b></a>)</p>
+          <p class="mp-more">Recently featured: <a href="Vanguard_class">Vanguard class</a> · <a href="Argon_Industries">Argon Industries</a> · <a href="Phengoclept">Phengoclept</a><br><a href="https://raddwastaken.art/stories/tlsi/"><b>Read Vasek's account</b></a> · <a href="#all"><b>All articles</b></a></p>
+        </div>
+      </section>
+      <section class="mp-box mp-green">
+        <h2>Did you know ...</h2>
+        <div class="in">
+          <figure class="mp-pic mp-pic-small"><img src="images/argon-symbol.webp" alt="The Argon Industries symbol"><figcaption>The Argon symbol</figcaption></figure>
+          <ul>
+            <li>... that <a href="Argon_Industries">Argon Industries</a> uses its symbol <i>(pictured)</i> on its own, without the company's name?</li>
+            <li>... that a single <a href="Phengoclept">Phengoclept</a> cell, too small to see, holds enough energy to bring a cup of water most of the way to boiling?</li>
+            <li>... that <a href="Jinzhou_Kenzo">Jinzhou</a>'s word for sock means "foot shirt"?</li>
+            <li>... that the gas giant in the Asimov system is named after <a href="Bejors">a scientist who never saw it</a>?</li>
+            <li>... that for decades most people on Wask-ki blamed the cold on <a href="The_Wanderer">a blue star</a>, not on what was actually eating the sun?</li>
+            <li>... that the narrator of <a href="Was_It_Really_Worth_It"><i>Was It Really Worth It?</i></a> can fit <a href="Antle_Emili_Bernard">everything he owns</a> in a book bag, a suitcase and one box?</li>
+            <li>... that <a href="LP_Defense_Solutions">LP Defense</a> water cannons spray warm salt water, because cold water would kill people?</li>
+          </ul>
+        </div>
+      </section>
+    </div>
+    <div class="mp-col">
+      <section class="mp-box mp-blue">
+        <h2>Help us improve this article!</h2>
+        <div class="in">
+          <figure class="mp-pic"><img src="images/voidwalk.webp" alt="The Voidwalk logo"><figcaption>The Voidwalk logo</figcaption></figure>
+          <p>This week's article for improvement is <b><a href="Voidwalk">Voidwalk</a></b>, a name and logo from <a href="Wask-ki">Wask-ki</a>. Little else is recorded about it.</p>
+          <p><b>You can improve this article by:</b></p>
+          <ul>
+            <li>Sharing what you know on the <a href="https://discord.gg/j6ZrNMdA63">Discord</a>, the wiki's talk page</li>
+            <li>Expanding stubs like <a href="Kenji_Purnomo">Kenji Purnomo</a> and <a href="Antles_mother">Antle's mother</a></li>
+          </ul>
+          <p class="mp-more"><a href="https://discord.gg/j6ZrNMdA63"><b>Talk</b></a> · <a href="#all"><b>All articles</b></a></p>
+        </div>
+      </section>
+      <section class="mp-box mp-blue">
+        <h2>In the news</h2>
+        <div class="in">
+          <figure class="mp-pic mp-pic-small"><img src="images/labirhin.webp" alt="Labirhin's profile picture"><figcaption>Labirhin</figcaption></figure>
+          <ul>
+            <li><b><a href="Labirhin">Labirhin</a></b> <i>(pictured)</i> and his series <b><a href="Mau_Makan_Apa"><i>Mau Makan Apa¿</i></a></b> get their own articles.</li>
+            <li>The wiki is renamed <b>WikiRadd</b>, with its in-world pages becoming <b><a href="Wask-ki">Waskipedia</a></b>.</li>
+            <li>Every character's <a href="Faraday#Ballot">Faraday ballot</a> stamp is added to their article.</li>
+            <li>New articles on <a href="Linyx">Linyx Technologies</a>, <a href="CenturyStar">CenturyStar</a> and <a href="Voidwalk">Voidwalk</a>, with their logos.</li>
+          </ul>
+          <p><b>Ongoing:</b> <a href="Was_It_Really_Worth_It"><i>Was It Really Worth It?</i></a> episode 2 in production · <a href="TLSI_real_world"><i>The Long Shot Initiative</i></a> audiobook</p>
+        </div>
+      </section>
+    </div>
   </div>
 
   <div id="all"></div>
@@ -41,6 +80,7 @@
 <script>
 (function(){
   var INTRO = {};
+  document.getElementById('mp-count').textContent = ARTICLES.length;
   var host = document.getElementById('all');
   GROUPS.forEach(function(g){
     var h = document.createElement('h2'); h.textContent = g.name; h.id = 'g-' + g.key; host.appendChild(h);
