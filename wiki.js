@@ -25,7 +25,6 @@
   var REPO = 'https://github.com/alternomoney-debug/raddwastaken-wiki';
   var me = known[file];
   var isShow = !!(me && me.show === file);
-  if (isShow) root.classList.add('show-mode');
   // in-world pages belong to Waskipedia; real life, the show, NILA and Show info pages belong to WikiRadd
   var outside = !me || isShow || /\((NILA|RL)\)$/.test(me.t) || me.cat === 'rad' || me.cat === 'wirwi' || me.cat === 'wpeople';
   var SITE = outside ? 'WikiRadd' : 'Waskipedia', TAG = outside ? 'The Radd encyclopedia' : 'The Wask-ki encyclopedia';
