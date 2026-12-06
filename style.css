@@ -241,3 +241,15 @@ main > img.logo.wide{ display: block; max-width: 520px; width: 100%; margin: .5e
 .mp-pic-small{ width: 100px; }
 @media (max-width: 860px){ .mp-cols{ grid-template-columns: 1fr; } .mp-pic{ width: 100px; } }
 .mp-box ul{ overflow: hidden; }
+
+
+/* Show info pages: a fan-wiki look, so they never read like the Wikipedia-style articles */
+.show-mode{ --fan: #3d8bd9; }
+.show-mode h1{ font: 700 1.7em/1.3 var(--sans); border-bottom: 3px solid var(--fan); }
+.show-mode main h2{ font: 700 1.25em/1.4 var(--sans); padding: 4px 10px; border: 0; border-left: 5px solid var(--fan); background: var(--band); }
+.show-mode main h3{ color: var(--fan); }
+.show-mode .infobox{ border: 2px solid var(--fan); border-radius: 8px; overflow: hidden; padding: 0 0 6px; }
+.show-mode .infobox .ib-title{ background: var(--fan); color: #fff; padding: 8px; }
+.show-mode .infobox .ib-general{ background: var(--head); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); margin-bottom: 4px; }
+.show-mode .infobox th{ color: var(--fan); }
+.show-mode .wk-tabs a.on{ border-bottom-color: var(--fan); }
