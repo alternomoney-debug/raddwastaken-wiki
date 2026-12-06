@@ -70,6 +70,7 @@ window.ARTICLES = [
   { t: "Exoworo (RL)", u: "Exoworo", d: "Licensing and copyright agent for House on the Bluff", cat: "rad", also: ["Exo"] },
   { t: "Labirhin (RL)", u: "Labirhin", d: "Indonesian artist and animator who created Mau Makan Apa", cat: "rad", also: [] },
   { t: "Mau Makan Apa¿ (RL)", u: "Mau_Makan_Apa", d: "Webcomic and animated series by Labirhin", cat: "rad", also: ["Mau Makan Apa", "MMA", "Gix Busok"] },
+  { t: "Raddorbik Records (RL)", u: "Raddorbik_Records", d: "Record label for Rad and House on the Bluff", cat: "rad", also: ["Raddorbik", "Raddorbik Stories"] },
   { t: "House on the Bluff (RL)", u: "House_on_the_Bluff", d: "Rad's band", cat: "rad" },
   { t: "Fleet War (RL)", u: "Fleet_War", d: "Online naval game for up to 8 players", cat: "rad" },
   { t: "Battleship (RL)", u: "Battleship", d: "Classic Battleship, against a bot or a friend", cat: "rad" },
