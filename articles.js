@@ -67,7 +67,7 @@ window.ARTICLES = [
   { t: "The Long Shot Initiative (RL)", u: "TLSI_real_world", d: "The real book by Rad and Reza", cat: "rad", also: ["Rad and Reza", "Audiobook", "Project Hail Mary"] },
   { t: "Rad (RL)", u: "Rad", d: "Artist, animator, musician and modeler; makes all of this", cat: "rad", also: ["Radd", "Radd_Was_Taken"] },
   { t: "Caio (RL)", u: "Caio", d: "Coder and writer from Brazil, Rad's friend", cat: "rad", also: ["iamflakey", "Kaio", "Jarvis", "Kit Bodega", "Figura"] },
-  { t: "simuggog23 (RL)", u: "simuggog23", d: "Friend of Rad, also known as Cash", cat: "rad", also: ["Cash", "simuggog"] },
+  { t: "simuggog23 (RL)", u: "simuggog23", d: "Friend of Rad, also known as Cash", cat: "rad", also: ["Cash", "simuggog", "Sigmund_von_goon", "Sigma_good81", "Sigma_goon81", "Leo", "Benedict McPumpernickel II"] },
   { t: "Train_Boi (RL)", u: "Train_Boi", d: "Rad's best friend; co-director of Was It Really Worth It?", cat: "rad", also: ["TrainB0I", "Ldon", "Train Boi"] },
   { t: "Exoworo (RL)", u: "Exoworo", d: "Licensing and copyright agent for House on the Bluff", cat: "rad", also: ["Exo"] },
   { t: "Labirhin (RL)", u: "Labirhin", d: "Indonesian artist and animator who created Mau Makan Apa", cat: "rad", also: [] },
