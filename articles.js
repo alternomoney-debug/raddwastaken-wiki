@@ -44,7 +44,7 @@ window.ARTICLES = [
   { t: "Antle's mother (NILA)", u: "Antles_mother", d: "Antle's mother", cat: "wpeople" },
   { t: "Nana (NILA)", u: "Nana", d: "The woman who raised Antle", cat: "wpeople" },
   { t: "Kyru-Lo", u: "Kyru-Lo", show: "Kyru-Lo_show", d: "Kyru-Li's son, a Dreamer", cat: "people" },
-  { t: "Jakeb Pitu", u: "Jakeb_Pitu", show: "Jakeb_Pitu_show", d: "Runs Port Jiji for Argon", cat: "people", also: ["Pitu"] },
+  { t: "Jakeb Pitu", u: "Jakeb_Pitu", show: "Jakeb_Pitu_show", d: "Mayor of Port Jiji", cat: "people", also: ["Pitu"] },
   { t: "Kenji Purnomo", u: "Kenji_Purnomo", show: "Kenji_Purnomo_show", d: "Argon food board", cat: "people" },
   { t: "Warren Sawchuk", u: "Warren_Sawchuk", show: "Warren_Sawchuk_show", d: "Commander of LP Defense Solutions", cat: "people" },
   { t: "Lu'i", u: "Lui", show: "Lui_show", d: "A Dreamer who can teleport and time travel", cat: "people", also: ["Lui"] },
