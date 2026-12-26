@@ -56,7 +56,7 @@ window.ARTICLES = [
   { t: "Harbor Reclamation dam", u: "Harbor_Reclamation_dam", d: "The dam that broke in 2011", cat: "world", also: ["TL-21", "W.A.M. TL-21", "Vetirous Fisheries"] },
   { t: "Ferin", u: "Ferin", d: "The people of Wask-ki and their species", cat: "world", also: ["Vaskir", "Canis Vulpes", "Canis Lupus", "Feline", "Thylacine", "Species", "Rumham", "Luzoir", "Anoir", "Qurai"] },
   { t: "Air-Arc", u: "Air-Arc", d: "Argon's anti-gravity security vehicles", cat: "world", also: ["Air Arc"] },
-  { t: "LP Defense Solutions", u: "LP_Defense_Solutions", d: "Argon's security branch", cat: "world", also: ["LP Defense", "Argon Militia", "Dodgeball rule"] },
+  { t: "LP Defense Solutions", u: "LP_Defense_Solutions", d: "Argon's security and intelligence branch", cat: "world", also: ["LP Defense", "Argon Militia", "Dodgeball rule"] },
   { t: "Mark (currency)", u: "Mark", d: "Kanadian money: marks, kopecks and rubles", cat: "world", also: ["Kopeck", "Ruble", "Money", "KAD", "Nickel"] },
   { t: "Voidwalk", u: "Voidwalk", d: "A name and logo from Wask-ki", cat: "world" },
   { t: "CenturyStar", u: "CenturyStar", d: "Faraday's ground-based sibling", cat: "world" },
